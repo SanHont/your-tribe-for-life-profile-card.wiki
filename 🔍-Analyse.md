@@ -1,0 +1,3 @@
+Tijdens de analyse fase ben ik mij gaan verdiepen in Svelte, ik heb hulp gevraagd aan mede studenten omdat ik er niet uit kwam.
+Ik ben goed gaan kijken naar hoe ze alles deden en op die manier ben ik er zelf ook achter gekomen hoe ik het beste hiermee kan gaan werken.
+Het was even wennen ook omdat het natuurlijk weer na de vakantie even opstarten was en het allemaal nieuw is maar het lukt best aardig.
